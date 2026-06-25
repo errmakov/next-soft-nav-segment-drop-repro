@@ -1,0 +1,27 @@
+{
+    "name": "next-soft-nav-segment-drop-repro",
+    "private": true,
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "next dev -p 3100",
+        "build": "next build",
+        "start": "next start -p 3100",
+        "test:e2e": "playwright test",
+        "repro": "PROD=1 ITER=25 playwright test segment-drop"
+    },
+    "dependencies": {
+        "@tanstack/react-query": "^5.90.9",
+        "@tanstack/react-table": "^8.21.2",
+        "next": "16.2.9",
+        "react": "19.2.7",
+        "react-dom": "19.2.7"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.50.0",
+        "@types/node": "^20",
+        "@types/react": "^19.2",
+        "@types/react-dom": "^19.2",
+        "typescript": "^5"
+    }
+}

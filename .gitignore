@@ -1,0 +1,22 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next
+/out
+
+# production build artifacts
+*.tsbuildinfo
+next-env.d.ts
+
+# playwright
+/test-results
+/playwright-report
+/blob-report
+/.playwright
+
+# misc
+.DS_Store
+*.pem
+.env*.local
+npm-debug.log*
